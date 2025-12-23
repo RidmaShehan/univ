@@ -1,0 +1,27 @@
+# Admin Panel .gitignore
+
+# Uploads
+uploads/*
+!uploads/.gitkeep
+
+# Configuration (if sensitive)
+# app/config/database.php
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+
